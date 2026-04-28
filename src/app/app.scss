@@ -1,0 +1,16 @@
+table, th, td {
+    border: 1px solid #171041;
+    border-collapse: collapse;
+}
+table { width: 40%; }
+td, th {
+    padding: 2%;
+}
+th {
+    background-color: #171041;
+    color: #fff;
+    text-align: center;
+}
+tr:nth-child(even) {
+    background-color: rgb(202, 205, 241);
+}
